@@ -1,278 +1,610 @@
-﻿
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="tr">
 <head>
 	<meta charset="utf-8">
 	<meta http-equiv="X-UA-Compatible" content="IE=edge">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<meta name="description" content="Açıklama">
-    <meta name="keywords" content="Mersin sahil taksi,sahil taksi,forum taksi,hilton taksi,bana en yakın taksi,en yakın taksi,otogar taksi,Yenişehir taksi,pozcu taksi,hızlı taksi,uygun taksi,mersin taksi,özlem taksi,33 taksi,Arap taksi,taksi">
-	<meta name="author" content="baguvix.com.tr">
-	<link rel="icon" href="resimler/favicon.ico">
-    <title>Sahil Taksi - Mersin Yenişehir</title> 
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+
+	<!-- SEO Primary Meta Tags -->
+	<title>Sahil Taksi Mersin | Yenişehir 7/24 Taksi | 0530 920 78 39</title>
+	<meta name="title" content="Sahil Taksi Mersin | Yenişehir 7/24 Taksi | 0530 920 78 39">
+	<meta name="description" content="Mersin Yenişehir Sahil Taksi - Palmiye, Pozcu, Forum Mersin ve tüm Yenişehir'de 7/24 hızlı, güvenilir ve uygun taksi. Hemen arayın: 0530 920 78 39.">
+	<meta name="keywords" content="sahil taksi, mersin sahil taksi, yenişehir taksi, palmiye taksi, pozcu taksi, forum mersin taksi, mersin marina taksi, mersin otogar taksi, çukurova havalimanı taksi, mersin şehir hastanesi taksi, 7/24 taksi mersin, en yakın taksi, uygun taksi mersin">
+	<meta name="author" content="Sahil Taksi">
+	<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+	<link rel="canonical" href="https://www.mersinsahiltaksi.com/">
+
+	<!-- Mobile & PWA Theme Tags -->
+	<meta name="theme-color" content="#FFC61A">
+	<meta name="msapplication-TileColor" content="#FFC61A">
+	<meta name="apple-mobile-web-app-capable" content="yes">
+	<meta name="mobile-web-app-capable" content="yes">
+	<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+	<meta name="apple-mobile-web-app-title" content="Sahil Taksi">
+	<meta name="format-detection" content="telephone=no">
+
+	<!-- Geo & Local SEO Tags -->
+	<meta name="geo.region" content="TR-33">
+	<meta name="geo.placename" content="Mersin, Yenişehir, Palmiye Mahallesi">
+	<meta name="geo.position" content="36.783138;34.606547">
+	<meta name="ICBM" content="36.783138, 34.606547">
+
+	<!-- Open Graph -->
+	<meta property="og:type" content="business.business">
+	<meta property="og:locale" content="tr_TR">
+	<meta property="og:site_name" content="Sahil Taksi Mersin">
+	<meta property="og:title" content="Sahil Taksi Mersin | Yenişehir 7/24 Taksi - 0530 920 78 39">
+	<meta property="og:description" content="Mersin Yenişehir Palmiye, Pozcu ve tüm çevrede 7/24 taksi. Hemen arayın: 0530 920 78 39.">
+	<meta property="og:url" content="https://www.mersinsahiltaksi.com/">
+	<meta property="og:image" content="https://www.mersinsahiltaksi.com/resimler/dataa/5_ori.png">
+	<meta property="og:image:width" content="1200">
+	<meta property="og:image:height" content="630">
+	<meta property="og:image:alt" content="Sahil Taksi Mersin">
+
+	<!-- Twitter Card -->
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:title" content="Sahil Taksi Mersin | 7/24 Yenişehir Taksi">
+	<meta name="twitter:description" content="Mersin Yenişehir Palmiye, Pozcu ve tüm çevrede 7/24 taksi: 0530 920 78 39.">
+	<meta name="twitter:image" content="https://www.mersinsahiltaksi.com/resimler/dataa/5_ori.png">
+
+	<link rel="icon" type="image/x-icon" href="resimler/favicon.ico">
+
+	<!-- Preconnect & Fonts -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="preconnect" href="https://cdnjs.cloudflare.com">
+	<link rel="dns-prefetch" href="https://tile.openstreetmap.org">
+	<link href="https://fonts.googleapis.com/css?family=Fira+Sans+Condensed:700,800%7COpen+Sans:400,600,700,800&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+
+	<!-- Critical CSS Inline -->
+	<style>
+		body{margin:0;padding:0;overflow-x:hidden}
+		.hero-title{font-size:28px;line-height:1.2}
+		.hero-subtitle{font-size:15px;line-height:1.6}
+		.btn-hero-call,.btn-hero-whatsapp{display:inline-block;padding:14px 24px;font-size:14px;font-weight:700;border-radius:30px;text-decoration:none;min-height:48px;line-height:1.4}
+		.mobile-sticky-bar{display:none;position:fixed;bottom:0;left:0;right:0;z-index:99999;background:#1F1F1F;border-top:3px solid #FFC61A}
+		@media(max-width:767px){.mobile-sticky-bar{display:grid;grid-template-columns:1.3fr 1.1fr 0.8fr;height:auto;min-height:60px;padding-bottom:env(safe-area-inset-bottom,0px)}}
+		.mobile-sticky-bar a{display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-decoration:none;padding:10px 4px;min-height:48px;font-weight:700}
+		.mobile-sticky-bar .bar-call{background:#22c55e;color:#fff}
+		.mobile-sticky-bar .bar-whatsapp{background:#25D366;color:#fff}
+		.mobile-sticky-bar .bar-location{background:#FFC61A;color:#1F1F1F}
+		.mobile-sticky-bar a i{font-size:20px;margin-bottom:2px}
+		.mobile-sticky-bar a span{font-size:11px;font-weight:700;letter-spacing:0.3px}
+		@media(min-width:768px){.mobile-sticky-bar{display:none!important}}
+	</style>
+
+	<!-- CSS -->
 	<link href="assets/css/bootstrap-grid.css" rel="stylesheet">
-	<link href="assets/css/font-awesome.css" rel="stylesheet">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
 	<link href="assets/css/swiper.css" rel="stylesheet">
 	<link href="assets/css/swipebox.css" rel="stylesheet">
 	<link href="assets/css/zoomslider.css" rel="stylesheet">
-	<link href="assets/css/style.css?03" rel="stylesheet">
-	<link rel="stylesheet" href="https://ajax.googleapis.com/ajax/libs/jqueryui/1.12.1/themes/smoothness/jquery-ui.css">
-	<link href="https://fonts.googleapis.com/css?family=Fira+Sans+Condensed:700,800%7COpen+Sans:400,600,700" rel="stylesheet"> 
+	<link href="assets/css/style.css?v=3.0" rel="stylesheet">
+
 	<script type="text/javascript" src="assets/js/modernizr-2.6.2.min.js"></script>
-	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-	</head>
+
+	<!-- Structured Data / JSON-LD -->
+	<script type="application/ld+json">
+	{
+		"@context": "https://schema.org",
+		"@type": ["TaxiService", "LocalBusiness"],
+		"name": "Sahil Taksi Mersin",
+		"alternateName": "Sahil Taksi Yenişehir",
+		"image": "https://www.mersinsahiltaksi.com/resimler/dataa/5_ori.png",
+		"@id": "https://www.mersinsahiltaksi.com/",
+		"url": "https://www.mersinsahiltaksi.com/",
+		"telephone": "+905309207839",
+		"email": "info@taksisahil.com",
+		"priceRange": "₺₺",
+		"address": {
+			"@type": "PostalAddress",
+			"streetAddress": "Palmiye Mah. 1218. Sk.",
+			"addressLocality": "Yenişehir",
+			"addressRegion": "Mersin",
+			"postalCode": "33030",
+			"addressCountry": "TR"
+		},
+		"geo": {
+			"@type": "GeoCoordinates",
+			"latitude": 36.783138,
+			"longitude": 34.606547
+		},
+		"openingHoursSpecification": {
+			"@type": "OpeningHoursSpecification",
+			"dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+			"opens": "00:00",
+			"closes": "23:59"
+		},
+		"areaServed": [
+			{"@type": "AdministrativeArea", "name": "Yenişehir"},
+			{"@type": "AdministrativeArea", "name": "Palmiye Mahallesi"},
+			{"@type": "AdministrativeArea", "name": "Pozcu"},
+			{"@type": "AdministrativeArea", "name": "Mezitli"},
+			{"@type": "AdministrativeArea", "name": "Akdeniz"},
+			{"@type": "AdministrativeArea", "name": "Mersin Şehir Hastanesi"},
+			{"@type": "AdministrativeArea", "name": "Çukurova Uluslararası Havalimanı"},
+			{"@type": "AdministrativeArea", "name": "Mersin Otogar"}
+		]
+	}
+	</script>
+</head>
 <body>
-	<div class="navbar-dark-transparent">	<div class="nav-wrapper" id="nav-wrapper">
-		<nav class="navbar navbar-static navbar-affix" data-spy="affix">
-			<div class="container">
-				<div class="navbar-header">
-					<button type="button" class="navbar-toggle collapsed">
-						<span class="sr-only">Toggle navigation</span>
-						<span class="icon-bar top-bar"></span>
-						<span class="icon-bar middle-bar"></span>
-						<span class="icon-bar bottom-bar"></span>
-					</button>
-					<a class="logo" href=""><img src="resimler/logo/logo_inner.png" alt="+905309207839"></a>
-				</div>
-				<div id="navbar" class="navbar-collapse collapse" style="border-bottom: 4px solid #FFC61A">
-					<button type="button" class="navbar-toggle collapsed">
-						<span class="sr-only">Toggle navigation</span>
-						<span class="icon-bar top-bar"></span>
-						<span class="icon-bar middle-bar"></span>
-						<span class="icon-bar bottom-bar"></span>
-					</button>
-					<ul class="nav navbar-nav">
 
-						<li><a href="#homepage-block-2">ANASAYFA</a></li>
-						<li><a href="#services">KURUMSAL</a></li>
-						
-						<li><a href="#block-footer">İLETİŞİM</a></li>
-
-					</ul>
-				</div>		
-			</div>
-		</nav>
-	</div>
-</div>
-	<div id="homepage-block-2" class="bgMove" style="background-image: url(assets/images/_homepage-1-bg.jpg);">
-		<div class="container content">
-			<h2>SAHİL TAKSİ İLE HER YERE!</h2>
-			<h1 style="color:#ffffff;font-size:24px;">SAHİL TAKSİ OLARAK HER LOKASYONA HİZMET VERMEKTEYİZ. BİZLERE 7 GÜN 24 SAAT ULAŞABİLİRSİNİZ.</h1>
-			<form class="form-validate">
-				<a target="_blank" href="tel:+905309207839" class="btn btn-yellow btn-bg-dark btn-lg"></i><span class="fa fa-mobile"></span> +905309207839</a>
-				<input type="hidden" id="type" name="type" value="2" class="ajaxField">
-			</form>
-
-			<div id="large-image">
-				<img src="assets/images/_car-big.png" class="car" alt="+905309207839">
-				<img src="assets/images/_car-splash.png" class="splash" alt="+905309207839">
-				<div class="dialog">
-					<span class="fa fa-phone"></span>
-					<h4 class="white" style="font-size: 20px; line-height: 1.9em;">7/24</h4>
-					<h3 class="yellow" style="font-size: 20px;">Hızlı ve<br>Güvenilir Taksi</h3>
-				</div>
-			</div>
-		</div>  
-	</div>
-	<div class="homepage-block-yellow-2">
-	</div>
-	<div class="homepage-block-yellow-3" style="background: #fbbc00;">
-		<div class="container">
-			<div class="row">
-				<div class="col-lg-3 col-md-6 col-sm-6">
-					<h3 style="font-size: 20px;text-transform: none;"><span class="fa fa-phone"></span>+905309207839</h3>
-				</div>
-				<div class="col-lg-3 col-md-6  col-sm-6">
-					<h3 style="font-size: 19px;text-transform: none;"><i class="fa fa-envelope" aria-hidden="true"></i>info@taksisahil.com</h3>
-				</div>
-				<div class="col-lg-4 col-md-6  col-sm-6" style="right: 38px;">
-					<h3 style="font-size: 18px;text-transform: none;text-align: right;"><span class="fa fa-map-marker"></span>  Yenişehir/Mersin <br>Palmiye, 1218. Sk., 33030</h3>
-				</div>
-
-
-
-
-				<div class="col-lg-2 col-md-6  col-sm-6">
-					<a href="#partners" class="btn btn-black-bordered btn-lg pull-right">KONUM</a>
-				</div>				
-			</div>
-		</div>
-	</div>
-	
-	
-			<section id="services">
-		<div class="container">
-			<h4 class="yellow">Kurumsal</h4>
-			<h2 class="h1">Hakkımızda</h2>
-			<div class="row" style="    margin-bottom: 80px;">
-				<div class="col-md-7 col-sm-12 col-ms-12">	
-			<p class="aligncenter" style="text-align: left;"><p><span style="color: rgb(31, 31, 31); font-size: 14px;">Uzun yıllardan bu yana "SAHİL TAKSİ" olarak faaliyet göstermekteyiz. Ekibimiz seçkin ve tecrübeli kişilerden oluşup, araçlarımız aynı marka ve aynı modele sahiptir. Siz değerli müşterilerimizin 24 saat huzur ve güven içerisinde şehir içi ve şehir dışı ulaşımlarınızda "SAHİL TAKSİ" misafir perverliği ve kalitesiyle hizmetinizdeyiz.</span><b style="color: rgb(31, 31, 31); font-size: 14px;"><br></b></p><p><b style="color: rgb(31, 31, 31); font-size: 14px;"><br></b></p><p><b style="color: rgb(31, 31, 31); font-size: 14px;">7/24 Taksi Hizmeti</b><br style="color: rgb(31, 31, 31); font-size: 14px;"><span style="color: rgb(31, 31, 31); font-size: 14px;">Güvenilir şoför ağımızdan oluşan araçlarımız 7/24 hizmetinizdedir. Araçlarımız klimalıdır.</span><br style="color: rgb(31, 31, 31); font-size: 14px;"><br style="color: rgb(31, 31, 31); font-size: 14px;"><b style="color: rgb(31, 31, 31); font-size: 14px;">Güvenilir Hizmet</b><br style="color: rgb(31, 31, 31); font-size: 14px;"><span style="color: rgb(31, 31, 31); font-size: 14px;">Taksilerimiz deneyimli şoför ve klimalı araçlardan oluşan güvenli bir ekip tarafından kullanılmaktadır.</span><br style="color: rgb(31, 31, 31); font-size: 14px;"><br style="color: rgb(31, 31, 31); font-size: 14px;"><b style="color: rgb(31, 31, 31); font-size: 14px;">Geniş Hizmet Ağı</b><br style="color: rgb(31, 31, 31); font-size: 14px;"><span style="color: rgb(31, 31, 31); font-size: 14px;">Şehiriçi, şehirdışı, havaalanı taşımacılığı ve personel taşımacılığı dahil çok alanda yanınızdayız.</span><br style="color: rgb(31, 31, 31); font-size: 14px;"><br style="color: rgb(31, 31, 31); font-size: 14px;"><br style="color: rgb(31, 31, 31); font-size: 14px;"><span style="color: rgb(31, 31, 31); font-size: 14px;"></span><br></p></p>
-				</div>
-				<div class="col-md-4 col-sm-6 col-ms-6">	
-<img height="400px" src="resimler/dataa/5_ori.png" alt="Kurumsal">
-				</div>
-				</div>
-			<h4 class="yellow">HOŞGELDİNİZ</h4>
-			<h2 class="h1">HİZMETLERİMİZ</h2>
-			<div class="row">
-				
-				 				<div class="col-md-3 col-sm-6 col-ms-6 matchHeight">	
-					<div class="image"><img src="resimler/datab/_services_4.png" alt="PERSONEL TAŞIMACILIK"></div>
-					<h5>PERSONEL TAŞIMACILIK</h5>
-					<p>Özel anlarınızda taşıma hizmeti verilir.</p>
-				</div>
-				 				<div class="col-md-3 col-sm-6 col-ms-6 matchHeight">	
-					<div class="image"><img src="resimler/datab/_services_3.png" alt="HAVAALANI TAŞIMACILIK"></div>
-					<h5>HAVAALANI TAŞIMACILIK</h5>
-					<p>Uçağınıza kadar size eşlik ediyoruz.</p>
-				</div>
-				 				<div class="col-md-3 col-sm-6 col-ms-6 matchHeight">	
-					<div class="image"><img src="resimler/datab/_services_2.png" alt="ŞEHİRDIŞI TAŞIMACILIK"></div>
-					<h5>ŞEHİRDIŞI TAŞIMACILIK</h5>
-					<p>Şehirdışına hızlı ve güvenli taşımacılık.</p>
-				</div>
-				 				<div class="col-md-3 col-sm-6 col-ms-6 matchHeight">	
-					<div class="image"><img src="resimler/datab/_services_1.png" alt="ŞEHİRİÇİ TAŞIMACILIK"></div>
-					<h5>ŞEHİRİÇİ TAŞIMACILIK</h5>
-					<p>Şehiriçinde hedefinize çabucak varın.</p>
-				</div>
-				   
-			</div>
-		</div>
-	</section>
-		
-
-
-
-
-
-		
-
-
-
-<hr class="lg" style="margin: 25px 0 14px 0;">
-
-
-
-
-
-	<section id="car-block">
-	 	<div class="car-right animation-block"><img src="resimler/datad/_car_big_side_1.png" alt="GÜVENLİ YOLCULUĞUN ADRESİ..."></div>
-		<div class="container">
-			<div class="row">
-				<div class="col-md-7">
-					<h4 class="yellow">SAHİL TAKSİ</h4>
-					<h2 class="h1">GÜVENLİ YOLCULUĞUN ADRESİ...</h2>
-				</div>
-				<div class="col-md-6">
-					<p>Ülkemizin tüm noktalarına seyahat edebilme imkanımız vardır. Hızlı, güvenli ve konforlu bir şekilde ulaşım imkanına sahip olabilirsiniz.</p>
-					<ul class="check two-col strong">
-						<li>EKONOMİK FİYATLAR</li>
-						<li>KONFORLU ARAÇLAR</li>
-						<li>VIP SERVIS</li>
-						<li>HIZLI TAKSİ</li>
-						<li>LÜKS ARAÇLAR</li>
-						<li>ŞEHIRLER ARASI YOLCULUK</li>
-					</ul>
-					<a href="#block-footer" class="btn btn-yellow btn-lg btn-white">ARAÇLARIMIZ</a>
-				</div>
-			</div>
-		</div>
-	</section>
-
-
-
-
-	
-
-	<section id="partners">
-		<div class="container">
-			<div class="row">
-				<div class="col-md-3 col-sm-12">
-					<h4 class="black margin-0">MERSİN</h4>
-					<h2 class="white margin-0">SAHİL TAKSİ</h2>
-				</div>
-				<div class="col-md-9 col-sm-12">
-					<div class="row items">
-					  
- 					 
-					</div>				
-				</div>				
-			</div>
-		</div>
-	</section>
-<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3195.475924578502!2d34.606547!3d36.783138!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1527f34c958f204b%3A0x9818daf5b0707ab0!2zU0FIxLBMIFRBS1PEsA!5e0!3m2!1str!2str!4v1729193024554!5m2!1str!2str" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>	<section id="block-footer">
-		<div class="container">
-			<div class="row">
-				<div class="col-lg-4 col-md-6 col-sm-6 col-xs-12 col-ms-6">
-					<h4>KURUMSAL</h4>
-					<p>Uzun yıllardan bu yana "SAHİL TAKSİ" olarak faaliyet göstermekteyiz. Ekibimiz seçkin ve tecrübeli kişilerden oluşup, araçlarımız aynı marka ve aynı modele sahiptir. Siz değerli müşterilerimizin 24 saat huzur ve güven içerisinde şehir içi ve şehir dışı ulaşımlarınızda "SAHİL TAKSİ" misafir perverliği ve kalitesiyle hizmetinizdeyiz.</p>
-								
-				</div>
-				<div class="col-lg-5 col-md-5 hidden-md hidden-sm hidden-xs hidden-ms">					
-					<h4>MENÜ</h4>
-					<div class="row">
-						<div class="col-md-5">
-							<ul class="nav navbar-nav">
-						<li><a href="#home11">ANASAYFA</a></li>
-						<li><a href="#services">KURUMSAL</a></li>
-						
-
-							</ul>						
-						</div>
-						<div class="col-md-5">
-							<ul class="nav navbar-nav">
-						
-						<li><a href="#block-footer">İLETİŞİM</a></li>
-							</ul>						
-						</div>						
+	<!-- Navigation Bar -->
+	<header class="navbar-dark-transparent">
+		<div class="nav-wrapper" id="nav-wrapper">
+			<nav class="navbar navbar-static navbar-affix" data-spy="affix" aria-label="Ana Menü">
+				<div class="container">
+					<div class="navbar-header">
+						<button type="button" class="navbar-toggle collapsed" aria-label="Menüyü Aç/Kapat">
+							<span class="sr-only">Menüyü Aç/Kapat</span>
+							<span class="icon-bar top-bar"></span>
+							<span class="icon-bar middle-bar"></span>
+							<span class="icon-bar bottom-bar"></span>
+						</button>
+						<a class="logo" href="/" title="Sahil Taksi Mersin Yenişehir">
+							<img src="resimler/logo/logo_inner.png" alt="Sahil Taksi Mersin Logo" width="163" height="42">
+						</a>
+						<a href="tel:+905309207839" class="header-phone-btn" title="Sahil Taksi Telefon Numarası">
+							<i class="fa fa-phone"></i> 0530 920 78 39
+						</a>
 					</div>
 
+					<div id="navbar" class="navbar-collapse collapse" style="border-bottom: 4px solid #FFC61A">
+						<button type="button" class="navbar-toggle collapsed" aria-label="Menüyü Kapat">
+							<span class="sr-only">Menüyü Kapat</span>
+							<span class="icon-bar top-bar"></span>
+							<span class="icon-bar middle-bar"></span>
+							<span class="icon-bar bottom-bar"></span>
+						</button>
+						<ul class="nav navbar-nav">
+							<li><a href="#homepage-block-2">ANASAYFA</a></li>
+							<li><a href="#taksi-metre">ÜCRET HESAPLAMA</a></li>
+							<li><a href="#services">HİZMETLERİMİZ</a></li>
+							<li><a href="#car-block">KURUMSAL</a></li>
+							<li><a href="#bolgeler">BÖLGELERİMİZ</a></li>
+							<li><a href="#block-footer">İLETİŞİM</a></li>
+						</ul>
+					</div>
 				</div>
-				<div class="col-lg-3 col-md-6 col-sm-6 col-ms-6">					
+			</nav>
+		</div>
+	</header>
+
+	<!-- Hero -->
+	<section id="homepage-block-2" class="bgMove">
+		<div class="container content">
+			<div class="live-proximity-badge">
+				<span class="status-dot"></span>
+				<span><strong>7/24 HİZMET:</strong> Yenişehir / Palmiye ve tüm çevredeyiz</span>
+			</div>
+
+			<h1 class="hero-title">SAHİL TAKSİ MERSİN</h1>
+			<p class="hero-subtitle">Mersin Yenişehir'de <strong>Palmiye</strong>, <strong>Pozcu</strong> ve tüm çevre bölgelerde 7 gün 24 saat hızlı, güvenilir ve uygun fiyatlı taksi hizmeti. Hemen arayın, dakikalar içinde kapınızdayız!</p>
+
+			<div class="hero-cta-group">
+				<a href="tel:+905309207839" class="btn-hero-call" title="Sahil Taksi Telefonu ile Hemen Taksi Çağır">
+					<i class="fa fa-phone-volume"></i> HEMEN ARA: 0530 920 78 39
+				</a>
+				<a href="https://wa.me/905309207839?text=Merhaba,%20Sahil%20Taksi'den%20konumuma%20en%20yak%C4%B1n%20arac%C4%B1%20istiyorum." target="_blank" rel="noopener noreferrer" class="btn-hero-whatsapp" title="WhatsApp ile Konum Gönder">
+					<i class="fab fa-whatsapp"></i> WHATSAPP İLE ÇAĞIR
+				</a>
+			</div>
+
+			<div class="hero-badges">
+				<div class="hero-badge-item"><i class="fa fa-clock"></i> 7/24 Kesintisiz Hizmet</div>
+				<div class="hero-badge-item"><i class="fa fa-bolt"></i> Hızlı Varış</div>
+				<div class="hero-badge-item"><i class="fa fa-money-bill-wave"></i> Uygun Fiyat</div>
+				<div class="hero-badge-item"><i class="fa fa-snowflake"></i> Klimalı Araçlar</div>
+				<div class="hero-badge-item"><i class="fa fa-shield-halved"></i> Güvenilir Şoförler</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Yellow Quick Contact Bar -->
+	<section class="homepage-block-yellow-3" aria-label="Hızlı İletişim Bilgileri">
+		<div class="container">
+			<div class="row">
+				<div class="col-lg-3 col-md-6 col-sm-6 col-xs-12">
+					<div class="yellow-bar-card">
+						<div class="icon-wrap"><i class="fa fa-phone"></i></div>
+						<div class="card-text">
+							<h4>Bizi Arayın (7/24)</h4>
+							<a href="tel:+905309207839" title="Sahil Taksi Telefon Numarası">+90 530 920 78 39</a>
+						</div>
+					</div>
+				</div>
+				<div class="col-lg-3 col-md-6 col-sm-6 col-xs-12">
+					<div class="yellow-bar-card">
+						<div class="icon-wrap"><i class="fab fa-whatsapp"></i></div>
+						<div class="card-text">
+							<h4>WhatsApp Konum Hattı</h4>
+							<a href="https://wa.me/905309207839?text=Merhaba,%20Sahil%20Taksi'den%20ara%C3%A7%20istiyorum." target="_blank" rel="noopener noreferrer" title="WhatsApp Taksi Hattı">+90 530 920 78 39</a>
+						</div>
+					</div>
+				</div>
+				<div class="col-lg-3 col-md-6 col-sm-6 col-xs-12">
+					<div class="yellow-bar-card">
+						<div class="icon-wrap"><i class="fa fa-map-marker-alt"></i></div>
+						<div class="card-text">
+							<h4>Konumumuz</h4>
+							<a href="#durak-konumu" class="scroll-btn" title="Konumumuzu Gör">Palmiye / Yenişehir</a>
+						</div>
+					</div>
+				</div>
+				<div class="col-lg-3 col-md-6 col-sm-6 col-xs-12">
+					<div class="yellow-bar-card">
+						<div class="icon-wrap"><i class="fa fa-shield-alt"></i></div>
+						<div class="card-text">
+							<h4>Hizmet Durumu</h4>
+							<span><i class="fa fa-circle" style="color:#22c55e;font-size:10px;"></i> 7/24 Nöbetçi Araçlar</span>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Key Features -->
+	<section style="padding: 40px 0 20px 0; background: #F8F9FA;" aria-label="Öne Çıkan Ayrıcalıklar">
+		<div class="container">
+			<div class="local-feature-row" style="margin-top: 0;">
+				<div class="local-feature-card">
+					<div class="feat-icon"><i class="fa fa-clock"></i></div>
+					<div>
+						<h4>7/24 Kesintisiz Taksi</h4>
+						<p>Günün her saati arayabilir, en kısa sürede kapınızda olacak taksinizi çağırabilirsiniz.</p>
+					</div>
+				</div>
+				<div class="local-feature-card">
+					<div class="feat-icon"><i class="fa fa-phone-volume"></i></div>
+					<div>
+						<h4>Telefonla Kolay Taksi Çağır</h4>
+						<p>0530 920 78 39 numaramızı tek dokunuşla arayın veya WhatsApp'tan canlı konum gönderin.</p>
+					</div>
+				</div>
+				<div class="local-feature-card">
+					<div class="feat-icon"><i class="fa fa-plane-departure"></i></div>
+					<div>
+						<h4>Havalimanı &amp; Hastane Transferi</h4>
+						<p>Çukurova Havalimanı, Mersin Şehir Hastanesi ve otogara 7/24 sabit ve hesaplı tarife.</p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Taksi Ücret Hesaplama -->
+	<section id="taksi-metre">
+		<div class="container">
+			<h4 class="yellow text-center">TAHMİNİ ÜCRET HESAPLA</h4>
+			<h2 class="h1 text-center">MERSİN TAKSİ ÜCRET HESAPLAMA</h2>
+			<p class="text-center" style="max-width: 680px; margin: 0 auto 30px auto; color: #666;">Başlangıç ve varış noktalarınızı seçerek tahmini yolculuk ücretinizi hesaplayın. Güncel tarife: Açılış <strong>50 ₺</strong>, km başı <strong>60 ₺</strong>.</p>
+
+			<div class="taxi-calc-wrap">
+				<div class="taxi-calc-card">
+					<div class="taxi-calc-header">
+						<i class="fa fa-calculator yellow"></i>
+						<h5>TAKSİ ÜCRET HESAPLAMA</h5>
+					</div>
+
+					<div id="taxi-map" style="width:100%;height:300px;background:#e9ecef;"></div>
+
+					<div class="taxi-calc-form">
+						<div class="taxi-calc-row">
+							<label for="taxi-from"><i class="fa fa-circle" style="color:#22c55e;font-size:10px;"></i> Başlangıç Noktası</label>
+							<input type="text" id="taxi-from" placeholder="Örn: Mersin Otogarı" autocomplete="off">
+							<div id="from-suggestions" class="taxi-suggestions"></div>
+						</div>
+						<div class="taxi-calc-row">
+							<label for="taxi-to"><i class="fa fa-circle" style="color:#ef4444;font-size:10px;"></i> Varış Noktası</label>
+							<input type="text" id="taxi-to" placeholder="Örn: Forum Mersin" autocomplete="off">
+							<div id="to-suggestions" class="taxi-suggestions"></div>
+						</div>
+						<div class="taxi-swap-row">
+							<button type="button" class="btn-taxi-swap" onclick="swapTaxiPoints()"><i class="fa fa-exchange-alt"></i> Noktaları Değiştir</button>
+						</div>
+						<button type="button" id="btn-taxi-calc" class="btn-taxi-calc" onclick="calculateTaxiRoute()"><i class="fa fa-calculator"></i> ÜCRETİ HESAPLA</button>
+					</div>
+
+					<div id="taxi-result" class="taxi-calc-result" style="display:none;">
+						<div class="result-row" id="route-from-row" style="display:none;"><span>Başlangıç:</span><strong id="route-from-text"></strong></div>
+						<div class="result-row" id="route-to-row" style="display:none;"><span>Varış:</span><strong id="route-to-text"></strong></div>
+						<div class="result-divider"></div>
+						<div class="result-row"><span>Taksimetre Açılış:</span><strong>50,00 ₺</strong></div>
+						<div class="result-row"><span id="km-label">Mesafe (0 km):</span><strong id="km-cost">0,00 ₺</strong></div>
+						<div class="result-row" id="time-row"><span id="time-label">Tahmini Süre:</span><strong id="time-text">-</strong></div>
+						<div class="result-divider"></div>
+						<div class="result-row result-total"><span>TAHMİNİ ÜCRET:</span><strong id="total-cost">0,00 ₺</strong></div>
+						<p class="taxi-calc-note"><i class="fa fa-info-circle"></i> Bu ücret tahminidir. Kesin tutar taksimetreye göre belirlenir. Köprü/otoyol geçişleri ücrete dahil değildir.</p>
+					</div>
+
+					<div class="taxi-tariff-info">
+						<div class="tariff-badge"><i class="fa fa-tag"></i> Açılış: 50 ₺</div>
+						<div class="tariff-badge"><i class="fa fa-road"></i> km Başı: 60 ₺</div>
+						<div class="tariff-badge"><i class="fa fa-arrow-down"></i> Minimum: 230 ₺</div>
+						<div class="tariff-badge"><i class="fa fa-hourglass-half"></i> Bekleme: 500 ₺/saat</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Kurumsal & Hizmetler -->
+	<section id="services">
+		<div class="container">
+			<h4 class="yellow">KURUMSAL</h4>
+			<h2 class="h1">HAKKIMIZDA &amp; MERSİN SAHİL TAKSİ</h2>
+			<div class="row" style="margin-bottom: 60px;">
+				<div class="col-md-7 col-sm-12 col-xs-12 about-text-content">
+					<p>Uzun yıllardan bu yana <strong>"SAHİL TAKSİ"</strong> olarak Mersin'de faaliyet göstermekteyiz. Ekibimiz seçkin ve tecrübeli kişilerden oluşup, araçlarımız aynı marka ve modele sahiptir. Siz değerli müşterilerimizin 24 saat huzur ve güven içerisinde şehir içi ve şehir dışı ulaşımlarında <strong>Sahil Taksi</strong> misafirperverliği ve kalitesiyle hizmetinizdeyiz.</p>
+
+					<p>Palmiye, Pozcu, Forum Mersin, Marina ve tüm Yenişehir çevresinde 7 gün 24 saat kesintisiz aktif araçlarımızla yanınızdayız. İster kısa mesafe şehir içi ulaşım, ister havalimanı veya şehirlerarası transfer olsun; her an <strong>0530 920 78 39</strong> numaramızdan bize ulaşabilirsiniz.</p>
+
+					<div class="about-highlights">
+						<div class="highlight-box">
+							<h4><i class="fa fa-clock yellow"></i> 7/24 Kesintisiz Taksi</h4>
+							<p>Günün her saati arayabilir, en kısa sürede kapınızda olacak taksinizi çağırabilirsiniz.</p>
+						</div>
+						<div class="highlight-box">
+							<h4><i class="fa fa-car yellow"></i> Konforlu &amp; Klimalı Araçlar</h4>
+							<p>Tüm filomuz düzenli temizlenen, klimalı ve ferah araçlardan oluşmaktadır.</p>
+						</div>
+						<div class="highlight-box">
+							<h4><i class="fa fa-user-shield yellow"></i> Güvenilir &amp; Tecrübeli Şoförler</h4>
+							<p>Bölgeyi çok iyi bilen, saygılı ve profesyonel sürücülerle güvenli seyahat.</p>
+						</div>
+						<div class="highlight-box">
+							<h4><i class="fa fa-plane-departure yellow"></i> Havalimanı &amp; Şehirlerarası</h4>
+							<p>Çukurova Havalimanı, Otogar ve Türkiye'nin tüm illerine uygun transfer.</p>
+						</div>
+					</div>
+				</div>
+				<div class="col-md-5 col-sm-12 col-xs-12">
+					<div class="about-img-wrap">
+						<img src="resimler/dataa/5_ori.png" alt="Sahil Taksi Mersin Araç Filosu" width="450" height="380" loading="lazy">
+					</div>
+				</div>
+			</div>
+
+			<h4 class="yellow text-center">7/24 KALİTELİ VE HESAPLI ULAŞIM</h4>
+			<h2 class="h1 text-center" style="margin-bottom: 40px;">HİZMETLERİMİZ</h2>
+
+			<div class="row">
+				<div class="col-md-3 col-sm-6 col-xs-12">
+					<div class="service-box-custom">
+						<div>
+							<div class="service-icon-wrap">
+								<img src="resimler/datab/_services_1.png" alt="Mersin Şehiriçi Taksi" width="48" height="48" loading="lazy">
+							</div>
+							<h5>ŞEHİRİÇİ TAKSİ</h5>
+							<p>Yenişehir, Pozcu, Mezitli, Marina ve Forum Mersin gibi tüm noktalara en kısa rotayla hızlı varış.</p>
+						</div>
+						<div>
+							<a href="tel:+905309207839" class="btn-service-call"><i class="fa fa-phone"></i> Taksi Çağır</a>
+						</div>
+					</div>
+				</div>
+
+				<div class="col-md-3 col-sm-6 col-xs-12">
+					<div class="service-box-custom">
+						<div>
+							<div class="service-icon-wrap">
+								<img src="resimler/datab/_services_2.png" alt="Şehirlerarası Taksi Hizmeti" width="48" height="48" loading="lazy">
+							</div>
+							<h5>ŞEHİRLERARASI</h5>
+							<p>Mersin'den Adana, Antalya, Ankara, Konya ve tüm şehirlere konforlu ve ekonomik yolculuk.</p>
+						</div>
+						<div>
+							<a href="tel:+905309207839" class="btn-service-call"><i class="fa fa-phone"></i> Taksi Çağır</a>
+						</div>
+					</div>
+				</div>
+
+				<div class="col-md-3 col-sm-6 col-xs-12">
+					<div class="service-box-custom">
+						<div>
+							<div class="service-icon-wrap">
+								<img src="resimler/datab/_services_3.png" alt="Çukurova Havalimanı Taksi Transfer" width="48" height="48" loading="lazy">
+							</div>
+							<h5>HAVALİMANI TRANSFER</h5>
+							<p>Çukurova Uluslararası Havalimanı ve Şakirpaşa Havalimanı'na 7/24 gidiş-dönüş transfer.</p>
+						</div>
+						<div>
+							<a href="tel:+905309207839" class="btn-service-call"><i class="fa fa-phone"></i> Taksi Çağır</a>
+						</div>
+					</div>
+				</div>
+
+				<div class="col-md-3 col-sm-6 col-xs-12">
+					<div class="service-box-custom">
+						<div>
+							<div class="service-icon-wrap">
+								<img src="resimler/datab/_services_4.png" alt="Personel Taşımacılığı" width="48" height="48" loading="lazy">
+							</div>
+							<h5>PERSONEL TAŞIMACILIK</h5>
+							<p>Kurumlar ve özel günler için planlı, güvenli personel ve misafir taşıma hizmeti.</p>
+						</div>
+						<div>
+							<a href="tel:+905309207839" class="btn-service-call"><i class="fa fa-phone"></i> Taksi Çağır</a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<hr class="lg" style="margin: 25px 0 14px 0;">
+
+	<!-- Car Banner -->
+	<section id="car-block">
+		<div class="container">
+			<div class="row" style="display: flex; align-items: center; flex-wrap: wrap;">
+				<div class="col-md-6 col-xs-12">
+					<h4 class="yellow">SAHİL TAKSİ MERSİN</h4>
+					<h2 class="h1">GÜVENLİ YOLCULUĞUN ADRESİ</h2>
+					<p>Mersin Yenişehir'de 7/24 hizmet veren Sahil Taksi ile tek dokunuşla taksi çağırabilir veya WhatsApp üzerinden canlı konum göndererek aracınızı kapınıza isteyebilirsiniz.</p>
+					<ul class="check two-col strong">
+						<li>EKONOMİK FİYATLAR</li>
+						<li>KLİMALI ARAÇLAR</li>
+						<li>VIP SERVİS</li>
+						<li>HIZLI TAKSİ</li>
+						<li>LÜKS ARAÇLAR</li>
+						<li>ŞEHİRLERARASI YOLCULUK</li>
+					</ul>
+					<a href="tel:+905309207839" class="btn btn-yellow btn-lg btn-white" style="margin-top: 15px;"><i class="fa fa-phone"></i> HEMEN ARA: 0530 920 78 39</a>
+				</div>
+				<div class="col-md-6 col-xs-12 text-center" style="margin-top: 25px;">
+					<img src="resimler/datad/_car_big_side_1.png" alt="Sahil Taksi Güvenli ve Hızlı Araç" style="max-width: 100%; height: auto; border-radius: 12px; filter: drop-shadow(0 10px 25px rgba(0,0,0,0.15));" loading="lazy">
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Service Areas -->
+	<section id="bolgeler">
+		<div class="container">
+			<h4 class="yellow text-center">HİZMET AĞIMIZ</h4>
+			<h2 class="h1 text-center">MERSİN YENİŞEHİR VE ÇEVRE HİZMET BÖLGELERİMİZ</h2>
+			<p class="text-center" style="max-width: 750px; margin: 0 auto 20px auto; color: #666;">Sahil Taksi olarak aşağıdaki bölgelerde 7/24 aktif araçlarımızla dakikalar içinde yanınızdayız:</p>
+
+			<div class="region-badges-grid">
+				<div class="region-badge"><i class="fa fa-map-marker-alt"></i> Palmiye Mahallesi Taksi</div>
+				<div class="region-badge"><i class="fa fa-map-marker-alt"></i> Yenişehir Taksi</div>
+				<div class="region-badge"><i class="fa fa-map-marker-alt"></i> Pozcu Taksi</div>
+				<div class="region-badge"><i class="fa fa-building"></i> Forum Mersin Taksi</div>
+				<div class="region-badge"><i class="fa fa-ship"></i> Mersin Marina &amp; Sahil Taksi</div>
+				<div class="region-badge"><i class="fa fa-bus"></i> Mersin Otogar (MEŞOT) Taksi</div>
+				<div class="region-badge"><i class="fa fa-hospital"></i> Mersin Şehir Hastanesi Taksi</div>
+				<div class="region-badge"><i class="fa fa-plane"></i> Çukurova Havalimanı Transfer</div>
+				<div class="region-badge"><i class="fa fa-graduation-cap"></i> Mersin Üniversitesi Taksi</div>
+				<div class="region-badge"><i class="fa fa-city"></i> Mezitli &amp; Akdeniz Taksi</div>
+				<div class="region-badge"><i class="fa fa-shopping-bag"></i> Çarşı &amp; İş Merkezleri</div>
+				<div class="region-badge"><i class="fa fa-umbrella-beach"></i> Sahil Yolu &amp; Plajlar</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Why Us -->
+	<section style="padding: 60px 0; background: #F8F9FA;">
+		<div class="container">
+			<h4 class="yellow text-center">NEDEN SAHİL TAKSİ?</h4>
+			<h2 class="h1 text-center" style="margin-bottom: 40px;">BİZİ TERCİH ETMENİZ İÇİN 4 NEDEN</h2>
+			<div class="row">
+				<div class="col-md-3 col-sm-6 col-xs-12">
+					<div class="highlight-box" style="background:#fff;height:100%;">
+						<h4><i class="fa fa-clock yellow"></i> 7/24 Ulaşılabilirlik</h4>
+						<p>Gece yarısı da olsa telefonunuzu açıyoruz; nöbetçi araçlarımız her an hazır.</p>
+					</div>
+				</div>
+				<div class="col-md-3 col-sm-6 col-xs-12">
+					<div class="highlight-box" style="background:#fff;height:100%;">
+						<h4><i class="fa fa-tag yellow"></i> Şeffaf Fiyat</h4>
+						<p>Taksimetreye sadık, sürpriz ek ücret yok. Yolculuk öncesi tahmini ücreti görebilirsiniz.</p>
+					</div>
+				</div>
+				<div class="col-md-3 col-sm-6 col-xs-12">
+					<div class="highlight-box" style="background:#fff;height:100%;">
+						<h4><i class="fa fa-shield-halved yellow"></i> Güvenli Sürüş</h4>
+						<p>Deneyimli, bölgeyi bilen ve saygılı şoförlerle huzurlu bir yolculuk.</p>
+					</div>
+				</div>
+				<div class="col-md-3 col-sm-6 col-xs-12">
+					<div class="highlight-box" style="background:#fff;height:100%;">
+						<h4><i class="fa fa-snowflake yellow"></i> Temiz &amp; Klimalı</h4>
+						<p>Düzenli temizlenen, klimalı ve geniş bagajlı araçlarla konforlu seyahat.</p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Map -->
+	<section id="durak-konumu">
+		<div class="map-responsive-wrap">
+			<div class="map-overlay-badge">
+				<h5><i class="fa fa-taxi yellow"></i> SAHİL TAKSİ</h5>
+				<p>Palmiye, 1218. Sk., 33030 Yenişehir / Mersin</p>
+				<p style="color:#FFC61A; font-weight:700; margin-bottom:5px;"><i class="fa fa-clock"></i> 7/24 Hizmetinizdeyiz</p>
+				<a href="https://maps.google.com/?q=36.783138,34.606547" target="_blank" rel="noopener noreferrer"><i class="fa fa-directions"></i> Google Haritalarda Aç / Yol Tarifi Al</a>
+			</div>
+			<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3195.475924578502!2d34.606547!3d36.783138!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1527f34c958f204b%3A0x9818daf5b0707ab0!2zU0FIxLBMIFRBS1PEsA!5e0!3m2!1str!2str!4v1729193024554!5m2!1str!2str" width="100%" height="420" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" title="Sahil Taksi Mersin Harita Konumu"></iframe>
+		</div>
+	</section>
+
+	<!-- Footer -->
+	<section id="block-footer">
+		<div class="container">
+			<div class="row">
+				<div class="col-lg-4 col-md-6 col-sm-6 col-xs-12">
+					<h4>SAHİL TAKSİ MERSİN</h4>
+					<p>Mersin Yenişehir Palmiye, Pozcu ve tüm çevrede 7/24 hızlı, güvenilir ve uygun fiyatlı taksi hizmeti. Şehir içi, şehirlerarası, havalimanı ve personel taşımacılığı.</p>
+				</div>
+
+				<div class="col-lg-4 col-md-6 col-sm-6 col-xs-12">
+					<h4>HIZLI MENÜ</h4>
+					<ul class="nav navbar-nav footer-links">
+						<li><a href="#homepage-block-2">Anasayfa</a></li>
+						<li><a href="#services">Hizmetlerimiz</a></li>
+						<li><a href="#car-block">Kurumsal</a></li>
+						<li><a href="#bolgeler">Bölgelerimiz</a></li>
+						<li><a href="#taksi-metre">Ücret Hesaplama</a></li>
+						<li><a href="#durak-konumu">Konumumuz</a></li>
+					</ul>
+				</div>
+
+				<div class="col-lg-4 col-md-6 col-sm-6 col-xs-12">
 					<h4>İLETİŞİM</h4>
 					<ul class="address">
-						<li><span class="fa fa-map-marker"></span>Palmiye, 1218. Sk., 33030. Yenişehir/Mersin.</li>
-						<li><span class="fa fa-phone"></span>05309207839</li>
-						<li><span class="fa fa-envelope"></span>info@taksisahil.com</li>
-						
-					</ul>					
-				</div>		
+						<li><span class="fa fa-map-marker-alt yellow"></span> Palmiye, 1218. Sk., 33030 Yenişehir / Mersin</li>
+						<li><span class="fa fa-phone yellow"></span> <a href="tel:+905309207839" style="color:#fff;font-weight:700;">0530 920 78 39</a></li>
+						<li><span class="fab fa-whatsapp yellow"></span> <a href="https://wa.me/905309207839" target="_blank" rel="noopener noreferrer" style="color:#fff;">0530 920 78 39 (WhatsApp)</a></li>
+						<li><span class="fa fa-envelope yellow"></span> <a href="mailto:info@taksisahil.com" style="color:#fff;">info@taksisahil.com</a></li>
+					</ul>
+				</div>
 			</div>
 		</div>
 	</section>
 
 	<footer>
-		<div class="container">
-			 2024 © Sayfamızın Tüm Hakları Saklıdır... | Sahil TAKSİ			<a href="baguvix.com.tr" class="go-top hidden-xs hidden-ms"></a>
+		<div class="container text-center">
+			&copy; <span id="yil">2026</span> Sahil Taksi Mersin | Tüm Hakları Saklıdır.
+			<a href="#homepage-block-2" class="go-top hidden-xs hidden-ms" title="Yukarı Çık" aria-label="Yukarı Çık"><i class="fa fa-chevron-up"></i></a>
 		</div>
 	</footer>
 
+	<!-- Floating WhatsApp -->
+	<a href="https://wa.me/905309207839?text=Merhaba,%20Sahil%20Taksi'den%20ara%C3%A7%20%C3%A7a%C4%9F%C4%B1rmak%20istiyorum." target="_blank" rel="noopener noreferrer" class="floating-whatsapp" title="WhatsApp ile Taksi Çağır" aria-label="WhatsApp ile Taksi Çağır">
+		<i class="fab fa-whatsapp"></i>
+		<span class="floating-whatsapp-tooltip">7/24 Taksi Çağır</span>
+	</a>
+
+	<!-- Mobile Sticky Bar -->
+	<div class="mobile-sticky-bar" aria-label="Mobil Hızlı Taksi Çağırma Çubuğu">
+		<a href="tel:+905309207839" class="bar-call" title="0530 920 78 39 Hemen Ara">
+			<i class="fa fa-phone-volume"></i>
+			<span>HEMEN ARA</span>
+		</a>
+		<a href="https://api.whatsapp.com/send?phone=905309207839&text=Merhaba%20Sahil%20Taksi,%20taksi%20%C3%A7a%C4%9F%C4%B1rmak%20istiyorum." target="_blank" rel="noopener noreferrer" class="bar-whatsapp" title="WhatsApp ile Mesaj Gönder">
+			<i class="fab fa-whatsapp"></i>
+			<span>WHATSAPP</span>
+		</a>
+		<a href="https://api.whatsapp.com/send?phone=905309207839&text=Merhaba%20Sahil%20Taksi,%20bulundu%C4%9Fum%20konuma%20taksi%20istiyorum." id="btn-send-location" onclick="sendLocationSmart(event);" target="_blank" rel="noopener noreferrer" class="bar-location" title="WhatsApp ile Konum Gönder">
+			<i class="fa fa-map-marker-alt"></i>
+			<span>KONUM AT</span>
+		</a>
+	</div>
+
+	<!-- JavaScript -->
 	<script>var base_href = '/';</script>
 	<script type="text/javascript" src="assets/js/jquery.min.js"></script>
-	<script src="https://ajax.googleapis.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.js"></script>	
-
-	<script type="text/javascript" src="assets/js/plugins.min.js"></script>		
-	<script type="text/javascript">
-    (function () {
-        var options = {
-            whatsapp: "905309207839", // WhatsApp numarası
-            call_to_action: "Merhaba, nasıl yardımcı olabilirim?", // Görüntülenecek yazı
-            position: "right", 
-        };
-        var proto = document.location.protocol, host = "getbutton.io", url = proto + "//static." + host;
-        var s = document.createElement('script'); s.type = 'text/javascript'; s.async = true; s.src = url + '/widget-send-button/js/init.js';
-        s.onload = function () { WhWidgetSendButton.init(host, proto, options); };
-        var x = document.getElementsByTagName('script')[0]; x.parentNode.insertBefore(s, x);
-    })();
-</script>
-    <script src="assets/js/map-style.js"></script>
-	<script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCTRSHf8sjMCfK9PHPJxjJkwrCIo5asIzE"></script>	
-	<script type="text/javascript" src="assets/js/scripts.js"></script>
-    <script src="assets/js/SmoothScroll.js"></script>
-    <script src="assets/js/custom.js"></script>
+	<script src="https://ajax.googleapis.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.js" defer></script>
+	<script type="text/javascript" src="assets/js/plugins.min.js" defer></script>
+	<script type="text/javascript" src="assets/js/scripts.js" defer></script>
+	<script src="assets/js/SmoothScroll.js" defer></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" defer></script>
+	<script src="assets/js/custom.js" defer></script>
+	<script>document.getElementById('yil').textContent = new Date().getFullYear();</script>
 </body>
 </html>
-
-
-
