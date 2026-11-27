@@ -47,7 +47,7 @@ $(function () {
 // Akıllı Konum Atma Fonksiyonu:
 window.sendLocationSmart = function(e) {
     if (e && e.preventDefault) e.preventDefault();
-    var phone = '905309207839';
+    var phone = '905350570344';
     var defaultMsg = "Merhaba Sahil Taksi, bulunduğum adrese/konuma en yakın taksiyi yönlendirir misiniz?";
 
     var locBtn = document.getElementById('btn-send-location') || (e && e.currentTarget);
